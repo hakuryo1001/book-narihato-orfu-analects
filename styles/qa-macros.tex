@@ -1,12 +1,106 @@
 % Peing Q&A: one numbered chapter per question–answer pair.
-% Generated body uses \qaanswer after \chapter{question}.
+% Question, then answer. Each side is 原文, 吳語, 粵語.
+
+\definecolor{qaMsc}{HTML}{000000}
+\definecolor{qaWu}{HTML}{003A70}
+\definecolor{qaYue}{HTML}{0B5D1E}
+
+\newcommand{\qalanglabel}[1]{%
+  \par\vspace{0.9em}%
+  \noindent{\bfseries #1}\par\vspace{0.4em}%
+}
+
+\newcommand{\qablock}[2]{%
+  \begingroup
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.55em}%
+  \qalanglabel{#1}%
+  #2%
+  \endgroup
+}
+
+\newcommand{\qalangrun}[3]{%
+  \begingroup
+  \color{#1}%
+  \qablock{#2}{#3}%
+  \endgroup
+}
+
+\newcommand{\qasection}[1]{%
+  \par\vspace{1.1em}%
+  \noindent{\bfseries #1}\par\vspace{0.2em}%
+}
+
+\makeatletter
+\newcommand{\mixedrestore}{\jcz@restore}
+\newcommand{\mixedruby}{%
+  \renewcommand{\ruby}[2]{%
+    \origRuby{##1}{{\fontsize{6.4}{7.2}\selectfont ##2}}%
+  }%
+}
+\makeatother
+
+% Compatibility aliases for generated files. New mixed script uses ordinary \ruby.
+% These keep explicit faces so they still work outside mixedwu / mixedyue.
+\newcommand{\wuruby}[2]{%
+  \origRuby{#1}{{\goetsufont\fontsize{6.4}{7.2}\selectfont #2}}%
+}
+\newcommand{\yueruby}[2]{%
+  \origRuby{#1}{{\fontsize{6.4}{7.2}\selectfont\jc{#2}}}%
+}
+\newcommand{\wusiauzy}[2]{%
+  \origRuby{{\goetsuinline{#1}}}{{\fontsize{6.4}{7.2}\selectfont #2}}%
+}
+\newcommand{\wupart}[1]{\goetsuinline{#1}}
+\newcommand{\yuepart}[1]{\jc{#1}}
+\newenvironment{mixedwu}{%
+  \begingroup
+  \jczOff
+  \goetsuPUAOn
+  \mixedruby
+  \linespread{1.28}\selectfont
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.35em}%
+  \raggedright
+}{%
+  \par
+  \mixedrestore
+  \endgroup
+}
+\newenvironment{mixedyue}{%
+  \begingroup
+  \jcz{}%
+  % xeCJK classifies U+3099/U+309A as CM, so interchar tokens split
+  % those Jyutcitzi tone marks off the seat.  \jc turns tokens off;
+  % raw Jyutcitzi in this environment needs the same.
+  \XeTeXinterchartokenstate=0
+  \renewcommand{\ruby}[2]{%
+    \origRuby{##1}{{\jczFaceMing\fontsize{6.4}{7.2}\selectfont ##2}}%
+  }%
+  \linespread{1.28}\selectfont
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.35em}%
+  \raggedright
+}{%
+  \par
+  \jczOff
+  \endgroup
+}
+
+\newcommand{\qaspeaker}{%
+  \noindent{\bfseries 成鳩王夫}\par\vspace{0.45em}%
+}
 
 \newcommand{\qaanswer}[1]{%
   \begingroup
   \setlength{\parindent}{0pt}%
   \setlength{\parskip}{0.6em}%
-  \noindent{\bfseries 成鳩王夫}\par\vspace{0.5em}%
+  \qaspeaker
   #1%
   \endgroup
+  \clearpage
+}
+
+\newcommand{\qaclose}{%
   \clearpage
 }

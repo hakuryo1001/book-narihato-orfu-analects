@@ -1,13 +1,14 @@
 % -----------------------------------------------------------------------------
-% Goetsu sioji (月絶書) PUA glyphs — goetsusioji.ttf
+% Goetsu Siauzy (吳小字) PUA glyphs — fonts/goetsu-siauzy.ttf
 % Load after preamble/fonts-and-ruby.tex and preamble/jyutcitzi-mode.tex.
 %
-% PUA code points share Unicode space with Jyutcitzi.  Do not call \jczOff here:
-% that switches xeCJK to BabelStone Han, which lacks PUA glyphs, and with
-% fallback disabled they become tofu.  Instead, wrap content in \goetsufont only.
+% Siauzy lives in BMP Private Use.  mixedwu selects that face by code point
+% so Han stays BabelStone and Latin stays roman.  Do not switch the whole
+% environment to \goetsufont: goetsu-siauzy.ttf also contains Latin and Han.
 %
 %   \begin{goetsu}…\end{goetsu}
 %   \goetsuinline{…}
+%   \goetsuPUAOn
 % -----------------------------------------------------------------------------
 
 \makeatletter
@@ -16,33 +17,33 @@
 \goetsu@definedfalse
 
 \newcommand\goetsu@define{%
-  \newfontfamily{\goetsufont}{goetsusioji}[Path=\goetsu@path, Extension=.ttf]%
-  \newCJKfontfamily{\goetsuCJK}{goetsusioji}[Path=\goetsu@path, Extension=.ttf]%
+  \newfontfamily{\goetsufont}{\goetsu@file}[Path=\goetsu@path, Extension=.ttf]%
+  \newCJKfontfamily{\goetsuCJK}{\goetsu@file}[Path=\goetsu@path, Extension=.ttf]%
   \goetsu@definedtrue
 }
 
-% Real goetsusioji.ttf is ~13 MB (internal name: Source Han Serif CN).
-% A ~24 MB file named goetsusioji.ttf but containing Jyutcitzi is the wrong copy.
-
-\IfFileExists{../fonts/goetsusioji.ttf}{%
-  \def\goetsu@path{../fonts/}%
-  \goetsu@define
-}{%
-  \IfFileExists{fonts/goetsusioji.ttf}{%
-    \def\goetsu@path{fonts/}%
-    \goetsu@define
-  }{%
-    \IfFileExists{../../fonts/goetsusioji.ttf}{%
-      \def\goetsu@path{../../fonts/}%
+\newcommand\goetsu@try[2]{%
+  \ifgoetsu@defined\else
+    \IfFileExists{#1#2.ttf}{%
+      \def\goetsu@path{#1}%
+      \def\goetsu@file{#2}%
       \goetsu@define
-    }{%
-      \PackageWarningNoLine{goetsu}{%
-        goetsusioji.ttf not found (tried ../fonts/, fonts/, ../../fonts/);%
-        goetsu environment will pass text through unchanged%
-      }%
-    }%
-  }%
+    }{}%
+  \fi
 }
+
+% Prefer the book copy named goetsu-siauzy.ttf.
+\goetsu@try{fonts/}{goetsu-siauzy}
+\goetsu@try{../fonts/}{goetsu-siauzy}
+\goetsu@try{../../fonts/}{goetsu-siauzy}
+\goetsu@try{../../../fonts/}{goetsu-siauzy}
+
+\ifgoetsu@defined\else
+  \PackageWarningNoLine{goetsu}{%
+    goetsu-siauzy.ttf not found (tried fonts/, ../fonts/, ../../fonts/);%
+    goetsu environment will pass text through unchanged%
+  }%
+\fi
 
 \newcommand{\goetsu@typeset}[1]{%
   \begingroup
@@ -69,5 +70,67 @@
   }
   { }
 \ExplSyntaxOff
+
+% BMP PUA uses its own XeTeX class so mixedwu can switch only those glyphs
+% to goetsu-siauzy.ttf.  Tokens stay installed; the flag is environment-local.
+\newif\ifgoetsu@pua@on
+\goetsu@pua@onfalse
+\newXeTeXintercharclass\goetsu@pua@class
+
+\newcommand{\goetsuPUAOn}{%
+  \ifgoetsu@defined
+    \goetsu@assign@pua@class
+    \goetsu@pua@ontrue
+  \fi
+}
+\newcommand{\goetsuPUAOff}{\goetsu@pua@onfalse}
+
+\newcommand{\goetsu@assign@pua@class}{%
+  % "E000 to "F8FF
+  \count@="E000
+  \loop
+    \XeTeXcharclass\count@=\goetsu@pua@class
+    \ifnum\count@<"F8FF
+    \advance\count@\@ne
+  \repeat
+}
+
+% PUA used to be xeCJK Default. Copy those transitions so CJK groups still
+% open and close around Siauzy, then switch the face only while mixedwu is on.
+\ExplSyntaxOn
+\tl_new:N \l_goetsu_pua_tl
+\cs_new_protected:Npn \goetsu_install_pua_toks:
+  {
+    \goetsu@assign@pua@class
+    \int_step_inline:nnn { 0 } { 4095 }
+      {
+        \int_compare:nNnF {##1} = { \goetsu@pua@class }
+          {
+            \tl_set:Nx \l_goetsu_pua_tl
+              { \tex_the:D \tex_XeTeXinterchartoks:D ##1 \c_zero_int }
+            \tex_XeTeXinterchartoks:D ##1 \goetsu@pua@class =
+              {
+                \exp_not:o \l_goetsu_pua_tl
+                \ifgoetsu@pua@on \group_begin: \goetsufont \fi
+              }
+            \tl_set:Nx \l_goetsu_pua_tl
+              { \tex_the:D \tex_XeTeXinterchartoks:D \c_zero_int ##1 }
+            \tex_XeTeXinterchartoks:D \goetsu@pua@class ##1 =
+              {
+                \ifgoetsu@pua@on \group_end: \fi
+                \exp_not:o \l_goetsu_pua_tl
+              }
+          }
+      }
+  }
+\ExplSyntaxOff
+
+\newcommand{\goetsu@install@pua@toks}{%
+  \ifgoetsu@defined
+    \csname goetsu_install_pua_toks:\endcsname
+  \fi
+}
+
+\AtBeginDocument{\goetsu@install@pua@toks}
 
 \makeatother

@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  20 DEC 2026 23:48
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.5.14)  22 DEC 2026 00:20
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1012,17 +1012,18 @@ LaTeX Info: Package 'CJK.sty' has been disabled.
 )) (./preamble/jyutcitzi-mode.tex) (./preamble/goetsu.tex
 
 Package fontspec Info: 
-(fontspec)             Font family 'goetsusioji(0)' created for font
-(fontspec)             'goetsusioji' with options
-(fontspec)             [Path=../fonts/,Extension=.ttf].
+(fontspec)             Font family 'goetsu-siauzy(0)' created for font
+(fontspec)             'goetsu-siauzy' with options
+(fontspec)             [Path=fonts/,Extension=.ttf].
 (fontspec)              
 (fontspec)              This font family consists of the following NFSS
 (fontspec)             series/shapes:
 (fontspec)              
 (fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"[../fonts/goetsusioji.ttf]/OT:script=latn;language=d
-flt;"
+(fontspec)             <->"[fonts/goetsu-siauzy.ttf]/OT:script=latn;language=df
+lt;"
 
+\goetsu@pua@class=\XeTeXcharclass9
 )
 (./styles/numerals.tex
 (./submodules/latex-ideographic-description-character/styles/numerals.tex))
@@ -1607,8 +1608,7 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \@centerbox=\box142
 \c@ROWcellindex@=\count422
 ))
-(/Users/bon/Documents/latex-books-grand-migration/book-narihato-orfu-analects/o
-ut/narihato-orfu-analects.aux)
+(out/narihato-orfu-analects.aux)
 \openout1 = `narihato-orfu-analects.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
@@ -1733,78 +1733,807 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 10.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)) [1
+)
+File: out/goetsu-flag-ink.pdf Graphic file (type pdf)
+<use out/goetsu-flag-ink.pdf>
+) [1
 
 ] [2]
 [3]
 
 LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
-(Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 53.
+(Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 55.
 
+(out/narihato-orfu-analects.toc
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-(/Users/bon/Documents/latex-books-grand-migration/book-narihato-orfu-analects/o
-ut/narihato-orfu-analects.toc)
+ [4]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [5]
+Missing character: There is no ⋯ (U+22EF) in font [lmroman12-bold]:mapping=tex-
+text;!
+Missing character: There is no ⋯ (U+22EF) in font [lmroman12-bold]:mapping=tex-
+text;!
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [6]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [7]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [8]
+Underfull \vbox (badness 3919) has occurred while \output is active []
+
+ [9]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [10]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [11]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [12]
+[13]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [14])
 \tf@toc=\write5
 \openout5 = `narihato-orfu-analects.toc'.
 
- [4] (./chapters/2.tex [5]
+
+[15] (./chapters/1-quotes.tex [16] (./chapters/quotes/001.tex [17
+
+]
 Chapter 1.
 
-Package fontspec Info: 
-(fontspec)             Script 'CJK' not explicitly supported within font
-(fontspec)             'STFangsong'. Check the typeset output, and if it is
-(fontspec)             okay then ignore this warning. Otherwise a different
-(fontspec)             font should be chosen.
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [18
+
+]
+[19]) (./chapters/quotes/002.tex
+Chapter 2.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [20
 
 
-Package fontspec Info: 
-(fontspec)             Could not resolve font "STFangsong/BI" (it probably
-(fontspec)             doesn't exist).
+]
+[21]) (./chapters/quotes/003.tex
+Chapter 3.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [22
 
 
-Package fontspec Info: 
-(fontspec)             Could not resolve font "STFangsong/B" (it probably
-(fontspec)             doesn't exist).
+]
+[23]) (./chapters/quotes/004.tex
+Chapter 4.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [24
 
 
-Package fontspec Info: 
-(fontspec)             Could not resolve font "STFangsong/I" (it probably
-(fontspec)             doesn't exist).
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 9.
+ [25]
+[26]) (./chapters/quotes/005.tex
+Chapter 5.
 
-Package fontspec Info: 
-(fontspec)             Font family 'STFangsong(0)' created for font
-(fontspec)             'STFangsong' with options [Script={CJK}].
-(fontspec)              
-(fontspec)              This font family consists of the following NFSS
-(fontspec)             series/shapes:
-(fontspec)              
-(fontspec)             - 'normal' (m/n) with NFSS spec.:
-(fontspec)             <->"STFangsong/OT:script=hani;language=dflt;"
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <14.4> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 9.
+ [27
 
-Underfull \hbox (badness 10000) in paragraph at lines 29--31
-[]\TU/lmr/m/n/10 See the running head / TOC entry for this chap-
+
+]
+[28]) (./chapters/quotes/006.tex
+Chapter 6.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [29
+
+
+]
+[30]) (./chapters/quotes/007.tex
+Chapter 7.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [31
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [32]
+[33]) (./chapters/quotes/008.tex
+Chapter 8.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [34
+
+
+]
+[35]) (./chapters/quotes/009.tex
+Chapter 9.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [36
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [37]
+[38]) (./chapters/quotes/010.tex
+Chapter 10.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [39
+
+
+]
+[40]) (./chapters/quotes/011.tex
+Chapter 11.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [41
+
+
+]
+[42]) (./chapters/quotes/012.tex
+Chapter 12.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [43
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [44]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [45]
+[46]) (./chapters/quotes/013.tex
+Chapter 13.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [47
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [48]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [49]
+[50]) (./chapters/quotes/014.tex
+Chapter 14.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [51
+
+
+]
+[52]) (./chapters/quotes/015.tex
+Chapter 15.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [53
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [54]
+[55]) (./chapters/quotes/016.tex
+Chapter 16.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [56
+
+
+]
+[57]) (./chapters/quotes/017.tex
+Chapter 17.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [58
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [59]
+[60]) (./chapters/quotes/018.tex
+Chapter 18.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [61
+
+
+]
+[62]) (./chapters/quotes/019.tex
+Chapter 19.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [63
+
+
+]
+[64]) (./chapters/quotes/020.tex
+Chapter 20.
+Missing character: There is no ⋯ (U+22EF) in font [lmroman12-bold]:mapping=tex-
+text;!
+Missing character: There is no ⋯ (U+22EF) in font [lmroman12-bold]:mapping=tex-
+text;!
+Missing character: There is no ⋯ (U+22EF) in font [lmroman10-regular]:mapping=t
+ex-text;!
+Missing character: There is no ⋯ (U+22EF) in font [lmroman10-regular]:mapping=t
+ex-text;!
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [65
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [66]
+[67]) (./chapters/quotes/021.tex
+Chapter 21.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [68
+
+
+]
+[69]) (./chapters/quotes/022.tex
+Chapter 22.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [70
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [71]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [72]
+[73]) (./chapters/quotes/023.tex
+Chapter 23.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [74
+
+
+]
+[75]) (./chapters/quotes/024.tex
+Chapter 24.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [76
+
+
+]
+[77]) (./chapters/quotes/025.tex
+Chapter 25.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [78
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [79]
+[80]) (./chapters/quotes/026.tex
+Chapter 26.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [81
+
+
+]
+[82]) (./chapters/quotes/027.tex
+Chapter 27.
+
+LaTeX Font Warning: Font shape `TU/goetsu-siauzy(0)/bx/n' undefined
+(Font)              using `TU/goetsu-siauzy(0)/m/n' instead on input line 4.
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [83
+
+
+]
+[84]) (./chapters/quotes/028.tex
+Chapter 28.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [85
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [86]
+[87]) (./chapters/quotes/029.tex
+Chapter 29.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [88
+
+
+]
+[89]) (./chapters/quotes/030.tex
+Chapter 30.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [90
+
+
+]
+[91]) (./chapters/quotes/031.tex
+Chapter 31.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [92
+
+
+]
+[93]) (./chapters/quotes/032.tex
+Chapter 32.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [94
+
+
+]
+[95]) (./chapters/quotes/033.tex
+Chapter 33.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [96
+
+
+]
+[97]) (./chapters/quotes/034.tex
+Chapter 34.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [98
+
+
+]
+[99]) (./chapters/quotes/035.tex
+Chapter 35.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [100
+
+
+]
+[101]) (./chapters/quotes/036.tex
+Chapter 36.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [102
+
+
+]
+[103]) (./chapters/quotes/037.tex
+Chapter 37.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [104
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [105]
+[106]) (./chapters/quotes/038.tex
+Chapter 38.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [107
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [108]
+[109]) (./chapters/quotes/039.tex
+Chapter 39.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [110
+
+
+]
+[111]) (./chapters/quotes/040.tex
+Chapter 40.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [112
+
+
+]
+[113]) (./chapters/quotes/041.tex
+Chapter 41.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [114
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [115]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [116]
+[117]) (./chapters/quotes/042.tex
+Chapter 42.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [118
+
+
+]
+[119]) (./chapters/quotes/043.tex
+Chapter 43.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [120
+
+
+]
+[121]) (./chapters/quotes/044.tex
+Chapter 44.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [122
+
+
+]
+[123]) (./chapters/quotes/045.tex
+Chapter 45.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [124
+
+
+]
+[125]) (./chapters/quotes/046.tex
+Chapter 46.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [126
+
+
+]
+Missing character: There is no ⋯ (U+22EF) in font [lmroman10-regular]:mapping=t
+ex-text;!
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [127]
+[128]) (./chapters/quotes/047.tex
+Chapter 47.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [129
+
+
+]
+Underfull \hbox (badness 6157) in paragraph at lines 22--23
+[]\TU/BabelStoneHan(0)/m/n/10 首 先 官 話 和 普 通 話 不 是 同 一 個 概 念，|  儘 管 英 語 對 於 兩 者 
+的 解 釋 都
  []
 
 
-Underfull \hbox (badness 5681) in paragraph at lines 29--31
-\TU/lmr/m/n/10 ter, and the title line above: Goetsu glyphs can sit inside
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [130]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [131]
+[132]) (./chapters/quotes/048.tex
+Chapter 48.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [133
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [134]
+[135]) (./chapters/quotes/049.tex
+Chapter 49.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [136
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [137]
+[138]) (./chapters/quotes/050.tex
+Chapter 50.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [139
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [140]
+[141]) (./chapters/quotes/051.tex
+Chapter 51.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [142
+
+
+]
+[143]) (./chapters/quotes/052.tex
+Chapter 52.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [144
+
+
+]
+[145]) (./chapters/quotes/053.tex
+Chapter 53.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [146
+
+
+]
+Underfull \hbox (badness 3158) in paragraph at lines 24--25
+[]\TU/BabelStoneHan(0)/m/n/10 另 外  |「明 朝 見」|  是 官 話 \TU/lmr/m/n/10 + \TU/BabelS
+toneHan(0)/m/n/10 普 通 話 的 混 合 用 法，|  府 城 一 般 用  |「明 朝
  []
 
-[6
+[147]) (./chapters/quotes/054.tex
+Chapter 54.
 
-] [7])
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [148
+
+
+]
+[149]) (./chapters/quotes/055.tex
+Chapter 55.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [150
+
+
+]
+[151]) (./chapters/quotes/056.tex
+Chapter 56.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [152
+
+
+]
+[153]) (./chapters/quotes/057.tex
+Chapter 57.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [154
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [155]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [156]
+[157]) (./chapters/quotes/058.tex
+Chapter 58.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [158
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [159]
+[160]) (./chapters/quotes/059.tex
+Chapter 59.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [161
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [162]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [163]
+[164]) (./chapters/quotes/060.tex
+Chapter 60.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [165
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [166]
+[167]) (./chapters/quotes/061.tex
+Chapter 61.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [168
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [169]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [170]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [171]
+[172]) (./chapters/quotes/062.tex
+Chapter 62.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [173
+
+
+]
+[174]) (./chapters/quotes/063.tex
+Chapter 63.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [175
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [176]
+[177]) (./chapters/quotes/064.tex
+Chapter 64.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [178
+
+
+]
+[179]) (./chapters/quotes/065.tex
+Chapter 65.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [180
+
+
+]
+[181]) (./chapters/quotes/066.tex
+Chapter 66.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [182
+
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [183]
+[184]) (./chapters/quotes/067.tex
+Chapter 67.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [185
+
+
+]
+[186]) (./chapters/quotes/068.tex
+Chapter 68.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [187
+
+
+]
+[188]))
 No file narihato-orfu-analects.ind.
-[8
+[189
 
-] [9] [10]
-(/Users/bon/Documents/latex-books-grand-migration/book-narihato-orfu-analects/o
-ut/narihato-orfu-analects.aux)
+] [190] [191] (out/narihato-orfu-analects.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2022/08/05>
@@ -1815,13 +2544,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 32059 strings out of 468168
- 766606 string characters out of 5432815
- 1282974 words of memory out of 5000000
- 60157 multiletter control sequences out of 15000+600000
- 639963 words of font info for 137 fonts, out of 8000000 for 9000
+ 33055 strings out of 468168
+ 815026 string characters out of 5432815
+ 1830063 words of memory out of 5000000
+ 60949 multiletter control sequences out of 15000+600000
+ 639971 words of font info for 138 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 121i,12n,125p,511b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 121i,12n,125p,5692b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on /Users/bon/Documents/latex-books-grand-migration/book-narihat
-o-orfu-analects/out/narihato-orfu-analects.pdf (10 pages).
+Output written on out/narihato-orfu-analects.pdf (191 pages).
